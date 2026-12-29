@@ -62,8 +62,7 @@ const skills = [
 
 const WorkExperiences = [
   {
-    role: "Proofpoint - Email Security Analyst",
-    company: "Wipro",
+    role: "Email Security Analyst",
     period: "April 2018 - Present (1 year 2 months)",
     summary:
       "Worked mainly on ProofPoint Application(One of the best email security providers) with one of the best team members co-ordinating each other to deliver the best for the clients. Customer satisfications and deliveries are always met - receiving high appreciations",
@@ -84,7 +83,6 @@ const WorkExperiences = [
   },
   {
     role: "Data Security Administrator",
-    company: "Wipro",
     period: "Apri 2017 - March 2018 (1 year)",
     summary:
       "Started my carrer as a Security Administrator by learning and performing jobs on all the applications securing the data of a company. Learned about most of the Infrastructure Security Practices while giving my best in work",
@@ -104,9 +102,7 @@ const WorkExperiences = [
 
 const Educations = [
   {
-    name: "St.Joseph's College of Engineering",
     degree: "Instrumentation and Control Engineering",
-    place: "Chennai, TamilNadu, India",
     period: "2012 - 2016"
   }
 ];
@@ -266,7 +262,6 @@ const AboutPage = () => {
           <WorkExperienceContainer key={WorkExperience.role}>
             <h2>{WorkExperience.role}</h2>
             <small>{WorkExperience.period}</small>
-            <h3>{WorkExperience.company}</h3>
             <h4>Summary</h4>
             <p>{WorkExperience.summary}</p>
             <h4>Hightlights</h4>
@@ -282,11 +277,9 @@ const AboutPage = () => {
       <EducationsContainer>
         <h1>Education</h1>
         {Educations.map(education => (
-          <EducationContainer key={education}>
+          <EducationContainer key={education.degree}>
             <h2>{education.degree}</h2>
-            <h4>{education.name}</h4>
             <small>{education.period}</small>
-            <p>{education.place}</p>
           </EducationContainer>
         ))}
       </EducationsContainer>

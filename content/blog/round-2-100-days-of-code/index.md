@@ -1315,10 +1315,6 @@ Learned about a couple of new things,
 
 **Project:** Final touches to the Project
 
-![Jack Fitness Studio](images/34.jfs-pwa.jpg)
-
-**Live Demo:** <https://jackfitnessstudio.com>
-
 **Brief Description:**
 
 - Started the day with excitation about my completion of first client project.
@@ -1332,10 +1328,6 @@ Learned about a couple of new things,
 ### Day 33: July 27, 2019 - Saturday
 
 **Project:** Final touches to the Project
-
-![Jack Fitness Studio](images/33.jfs.jpg)
-
-**Live Demo:** <https://jackfitnessstudio.com>
 
 **Brief Description:**
 

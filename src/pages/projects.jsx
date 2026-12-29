@@ -33,19 +33,6 @@ const ProjectsPage = ({ data }) => (
       <ProjectsWrapper>
         <ProjectWrapper>
           <a
-            href="https://jackfitnessstudio.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>Jack Fitness Studio</span>
-            <Image
-              fluid={data.jackFitnessStudio.childImageSharp.fluid}
-              alt="Jack Fitness Studio"
-            />
-          </a>
-        </ProjectWrapper>
-        <ProjectWrapper>
-          <a
             href="https://navin-moorthy-crown-clothing.herokuapp.com/"
             target="_blank"
             rel="noopener noreferrer"
@@ -321,15 +308,6 @@ ProjectsPage.propTypes = {
 
 export const query = graphql`
   query {
-    jackFitnessStudio: file(
-      relativePath: { eq: "projects/jack-fitness-studio.jpg" }
-    ) {
-      childImageSharp {
-        fluid(traceSVG: { blackOnWhite: true }, quality: 100) {
-          ...GatsbyImageSharpFluid
-        }
-      }
-    }
     crownClothing: file(relativePath: { eq: "projects/crown-clothing.png" }) {
       childImageSharp {
         fluid(traceSVG: { blackOnWhite: true }, quality: 100) {
