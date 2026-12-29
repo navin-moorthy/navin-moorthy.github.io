@@ -671,7 +671,6 @@ Learned about a couple of new things,
 **Brief Description:**
 
 - No coding today.
-- Had some family time after long time in my native.
 - This is a much needed break.
 
 ---
@@ -1740,8 +1739,6 @@ Learned about a couple of new things,
 ### Day 11: July 01, 2019 - Monday
 
 **Project:** Organize my Old Projects
-
-![Projects Organized](images/11.old-projects-organized.jpg)
 
 **Live Demo:** <https://navin-moorthy.github.io/>
 

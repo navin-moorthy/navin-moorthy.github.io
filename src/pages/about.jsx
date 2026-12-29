@@ -196,7 +196,7 @@ const AboutPage = () => {
             <Icon src={github} alt="Github Logo" />
           </a>
           <a
-            href="https://www.linkedin.com/in/navinnavi19/"
+            href="https://www.linkedin.com/in/navin-moorthy/"
             style={{ borderBottom: "unset" }}
             target="_blank"
             rel="noopener noreferrer"

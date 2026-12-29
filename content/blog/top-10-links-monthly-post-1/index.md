@@ -49,7 +49,7 @@ Hacksplaining – As per the name here you can get a very clear explanation of a
 
 > ["Automated-Session-Handling using Burp Suite"](https://slides.com/riddhishreechaurasia/automated-session-handlingusing-burp-macros)
 
-A wonderful Session by [Riddhishree](https://twitter.com/_riddhishree) on Automated-Session-Handling, this could save a lot of time for pen testers who need to make different user logins for testing. I have attached the link to the slides shown in the session. Personally, this was my first Null meet in Bangalore chapter and I have gained a lot from those around there. Visit to [Null](https://null.co.in/) if you wish to attend the meetup.
+A wonderful Session by [Riddhishree](https://twitter.com/_riddhishree) on Automated-Session-Handling, this could save a lot of time for pen testers who need to make different user logins for testing. I have attached the link to the slides shown in the session. Personally, this was my first Null meet and I have gained a lot from those around there. Visit to [Null](https://null.co.in/) if you wish to attend the meetup.
 
 #### 7\. Vulnerability of the Month
 

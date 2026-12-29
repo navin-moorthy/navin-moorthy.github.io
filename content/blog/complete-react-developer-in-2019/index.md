@@ -1779,8 +1779,6 @@ Learned how to
 
 [View file changes in GitHub](https://github.com/navin-moorthy/crown-clothing-react/commit/10bb823e334935faef107eefa2b9322c8ee558a7?diff=split)
 
-![Storing User Data In Firebase](images/60.png)
-
 ### 88. Storing User Data In Our App
 
 `src/App.js`
