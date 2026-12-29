@@ -1492,7 +1492,7 @@ Learned about a couple of new things,
 
 **Progress:** Completed Angular Express Project
 
-**Live Demo:** <https://angular-express-issue-tracker.herokuapp.com/>
+**Live Demo:** <https://navin-moorthy.github.io/angular-express-issue-tracker/>
 
 **Brief Description:**
 

@@ -72,7 +72,7 @@ const ProjectsPage = ({ data }) => (
         </ProjectWrapper>
         <ProjectWrapper>
           <a
-            href="https://materialized-blog.herokuapp.com/"
+            href="https://github.com/navin-moorthy/material-blog-frontend"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -133,17 +133,11 @@ const ProjectsPage = ({ data }) => (
           </a>
         </ProjectWrapper>
         <ProjectWrapper>
-          <a
-            href="https://vanuss-v2.herokuapp.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Vanuss V2
-            <Image
-              fluid={data.vanuss.childImageSharp.fluid}
-              alt="Vanuss Nodified"
-            />
-          </a>
+          Vanuss V2
+          <Image
+            fluid={data.vanuss.childImageSharp.fluid}
+            alt="Vanuss Nodified"
+          />
         </ProjectWrapper>
         <ProjectWrapper>
           <a
