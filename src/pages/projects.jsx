@@ -33,7 +33,7 @@ const ProjectsPage = ({ data }) => (
       <ProjectsWrapper>
         <ProjectWrapper>
           <a
-            href="https://navin-moorthy-crown-clothing.herokuapp.com/"
+            href="https://navin-moorthy.github.io/crown-clothing-react/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -46,7 +46,7 @@ const ProjectsPage = ({ data }) => (
         </ProjectWrapper>
         <ProjectWrapper>
           <a
-            href="https://angular-express-issue-tracker.herokuapp.com"
+            href="https://navin-moorthy.github.io/angular-express-issue-tracker/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -85,7 +85,7 @@ const ProjectsPage = ({ data }) => (
         </ProjectWrapper>
         <ProjectWrapper>
           <a
-            href="https://to-do-ajax.herokuapp.com/todos"
+            href="https://navin-moorthy.github.io/ajax-to-do-app/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -98,7 +98,7 @@ const ProjectsPage = ({ data }) => (
         </ProjectWrapper>
         <ProjectWrapper>
           <a
-            href="http://yelp-camp-campground.herokuapp.com"
+            href="https://navin-moorthy.github.io/yelpcamp/"
             target="_blank"
             rel="noopener noreferrer"
           >
